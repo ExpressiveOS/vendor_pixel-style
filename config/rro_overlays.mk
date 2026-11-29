@@ -59,5 +59,4 @@ PRODUCT_PACKAGES += \
     UdfpsOverlay \
     VerifierResOverlay \
     WallpaperPicker2Overlay \
-    WallpaperPicker2PixelOverlay \
     WildlifeSettingsVpnOverlay2022
